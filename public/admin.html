@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard - Campus Lost & Found</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <nav>
+    <a href="/index.html" class="brand">Sai University Lost & Found</a>
+    <div class="nav-links" id="nav-links"></div>
+  </nav>
+
+  <main class="container">
+    <h1 style="color:var(--primary); margin-bottom:1.5rem;">Admin Control Panel</h1>
+
+    <section class="stats-grid" id="stats-grid">
+      <div class="stat-card"><h2 id="stat-total">-</h2><p>Total Items</p></div>
+      <div class="stat-card"><h2 id="stat-open">-</h2><p>Open Items</p></div>
+      <div class="stat-card"><h2 id="stat-resolved">-</h2><p>Resolved Items</p></div>
+      <div class="stat-card"><h2 id="stat-pending">-</h2><p>Pending Claims</p></div>
+      <div class="stat-card"><h2 id="stat-users">-</h2><p>Registered Users</p></div>
+    </section>
+
+    <h2 style="margin-bottom:0.75rem;">All Claims Management</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Claimant</th>
+          <th>Proof</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="admin-claims-body"><tr><td colspan="5">Loading...</td></tr></tbody>
+    </table>
+
+    <h2 style="margin-bottom:0.75rem;">All Campus Listings</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Type</th>
+          <th>Category</th>
+          <th>Reported By</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="admin-items-body"><tr><td colspan="6">Loading...</td></tr></tbody>
+    </table>
+  </main>
+
+  <script type="module" src="/js/admin.js"></script>
+</body>
+</html>

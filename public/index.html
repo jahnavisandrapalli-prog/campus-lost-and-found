@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Lost & Found Portal</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <nav>
+    <a href="/index.html" class="brand">Sai University Lost & Found</a>
+    <div class="nav-links" id="nav-links"></div>
+  </nav>
+
+  <main class="container">
+    <header class="hero">
+      <h1>Campus Lost & Found Portal</h1>
+      <p>Search reported lost or found belongings across campus, or submit a recovery claim.</p>
+    </header>
+
+    <section class="filter-bar">
+      <input type="text" id="search-input" placeholder="Search item name or keyword...">
+      <select id="type-filter">
+        <option value="">All Types (Lost & Found)</option>
+        <option value="lost">Lost Items</option>
+        <option value="found">Found Items</option>
+      </select>
+      <select id="category-filter">
+        <option value="">All Categories</option>
+        <option value="Electronics">Electronics</option>
+        <option value="ID Cards & Wallets">ID Cards & Wallets</option>
+        <option value="Books & Notes">Books & Notes</option>
+        <option value="Accessories">Accessories</option>
+        <option value="Clothing">Clothing</option>
+        <option value="Other">Other</option>
+      </select>
+      <input type="text" id="location-filter" placeholder="Filter by location (e.g. Library)">
+      <button class="btn" id="filter-btn">Search / Filter</button>
+    </section>
+
+    <section class="grid" id="items-grid">
+      <p>Loading items...</p>
+    </section>
+  </main>
+
+  <!-- Claim Modal -->
+  <div class="modal" id="claim-modal">
+    <div class="modal-content">
+      <h3 style="margin-bottom:0.75rem;">Submit Item Claim</h3>
+      <p id="claim-item-title" class="meta" style="margin-bottom:1rem;"></p>
+      <form id="claim-form">
+        <input type="hidden" id="claim-item-id">
+        <div class="form-group">
+          <label for="proof-desc">Proof of Ownership / Identifying Details</label>
+          <textarea id="proof-desc" rows="3" required placeholder="Describe unique marks, serial number, wallpaper, or contents..."></textarea>
+        </div>
+        <div style="display:flex; gap:0.5rem; justify-content:flex-end;">
+          <button type="button" class="btn" style="background:#64748b;" id="close-modal">Cancel</button>
+          <button type="submit" class="btn">Submit Claim</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="/js/home.js"></script>
+</body>
+</html>

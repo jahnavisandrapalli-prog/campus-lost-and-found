@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Report Lost or Found Item</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <nav>
+    <a href="/index.html" class="brand">Sai University Lost & Found</a>
+    <div class="nav-links" id="nav-links"></div>
+  </nav>
+
+  <main class="container">
+    <div class="form-box">
+      <h2 style="margin-bottom:1rem; color:var(--primary);">Report Lost or Found Item</h2>
+      <div id="report-alert" class="alert"></div>
+
+      <form id="report-form">
+        <div class="form-group">
+          <label>Listing Type</label>
+          <select id="type" required>
+            <option value="lost">I Lost an Item</option>
+            <option value="found">I Found an Item</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Item Name</label>
+          <input type="text" id="title" required placeholder="e.g., Blue Hydroflask Bottle">
+        </div>
+        <div class="form-group">
+          <label>Category</label>
+          <select id="category" required>
+            <option value="Electronics">Electronics</option>
+            <option value="ID Cards & Wallets">ID Cards & Wallets</option>
+            <option value="Books & Notes">Books & Notes</option>
+            <option value="Accessories">Accessories</option>
+            <option value="Clothing">Clothing</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Campus Location</label>
+          <input type="text" id="location" required placeholder="e.g., Library 2nd Floor / Cafeteria">
+        </div>
+        <div class="form-group">
+          <label>Date Lost / Found</label>
+          <input type="date" id="date" required>
+        </div>
+        <div class="form-group">
+          <label>Description</label>
+          <textarea id="description" rows="3" required placeholder="Color, brand, distinguishing features..."></textarea>
+        </div>
+        <div class="form-group">
+          <label>Optional Image URL</label>
+          <input type="url" id="imageUrl" placeholder="https://example.com">
+        </div>
+        <button type="submit" class="btn" style="width:100%;">Submit Report</button>
+      </form>
+    </div>
+  </main>
+
+  <script type="module" src="/js/report.js"></script>
+</body>
+</html>

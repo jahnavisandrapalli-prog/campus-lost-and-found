@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Dashboard - Campus Lost & Found</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <nav>
+    <a href="/index.html" class="brand">Sai University Lost & Found</a>
+    <div class="nav-links" id="nav-links"></div>
+  </nav>
+
+  <main class="container">
+    <h1 style="color:var(--primary); margin-bottom:1.5rem;">My Dashboard</h1>
+
+    <h2 style="margin-bottom:0.75rem;">Claims Received on My Reported Items</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>Claimant</th>
+          <th>Proof Provided</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="received-claims-body"><tr><td colspan="5">Loading...</td></tr></tbody>
+    </table>
+
+    <h2 style="margin-bottom:0.75rem;">My Reported Items</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Type</th>
+          <th>Location</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="my-items-body"><tr><td colspan="5">Loading...</td></tr></tbody>
+    </table>
+
+    <h2 style="margin-bottom:0.75rem;">Claims I Submitted</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th>My Proof</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody id="my-claims-body"><tr><td colspan="3">Loading...</td></tr></tbody>
+    </table>
+  </main>
+
+  <script type="module" src="/js/dashboard.js"></script>
+</body>
+</html>
